@@ -26,6 +26,8 @@
 - [Discard](CLI-Changes-Discard)
 - [Commit](CLI-Changes-Commit)
 - [Resolve](CLI-Changes-Resolve)
+- [Cherry Pick](CLI-Changes-Cherry-Pick)
+- [Revert](CLI-Changes-Revert)
 
 </details>
 
@@ -88,6 +90,7 @@
 
 - [Completions](CLI-Generated-Completions)
 - [Man](CLI-Generated-Man)
+- [Capabilities](CLI-Generated-Capabilities)
 
 </details>
 
@@ -95,6 +98,7 @@
 
 **Guides**
 
+- [Automation](Guides-Automation)
 - [Watching CI](Guides-Watching-CI)
 
 **Rust practices**
