@@ -83,6 +83,16 @@
 </details>
 
 
+<details>
+<summary><a href="CLI-Generated">Generated</a></summary>
+
+- [Completions](CLI-Generated-Completions)
+- [Man](CLI-Generated-Man)
+
+</details>
+
+- [Update](CLI-Update)
+
 **Guides**
 
 - [Watching CI](Guides-Watching-CI)
