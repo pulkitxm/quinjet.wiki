@@ -86,3 +86,49 @@
 **Guides**
 
 - [Watching CI](Guides-Watching-CI)
+
+**Rust practices**
+
+- [Overview](Practices)
+
+<details>
+<summary><a href="Practices-Studies">Studies</a></summary>
+
+- [Rustdesk](Practices-Studies-Rustdesk)
+- [Tauri](Practices-Studies-Tauri)
+- [Deno](Practices-Studies-Deno)
+- [Uv](Practices-Studies-Uv)
+- [Zed](Practices-Studies-Zed)
+- [Ripgrep](Practices-Studies-Ripgrep)
+- [Alacritty](Practices-Studies-Alacritty)
+- [Bat](Practices-Studies-Bat)
+- [Starship](Practices-Studies-Starship)
+- [Meilisearch](Practices-Studies-Meilisearch)
+- [Ruff](Practices-Studies-Ruff)
+- [Bevy](Practices-Studies-Bevy)
+- [Helix](Practices-Studies-Helix)
+- [Fd](Practices-Studies-Fd)
+- [Nushell](Practices-Studies-Nushell)
+- [Tokio](Practices-Studies-Tokio)
+- [Gitui](Practices-Studies-Gitui)
+- [Clap](Practices-Studies-Clap)
+
+</details>
+
+
+<details>
+<summary><a href="Practices-Patterns">Patterns</a></summary>
+
+- [Formatting and Style](Practices-Patterns-Formatting-and-Style)
+- [Lints and Static Analysis](Practices-Patterns-Lints-and-Static-Analysis)
+- [CI CD Patterns](Practices-Patterns-CI-CD-Patterns)
+- [Project Structure](Practices-Patterns-Project-Structure)
+- [Testing Strategies](Practices-Patterns-Testing-Strategies)
+- [Error Handling and API Design](Practices-Patterns-Error-Handling-and-API-Design)
+- [Rust Language Idioms](Practices-Patterns-Rust-Language-Idioms)
+- [Dependencies Release Distribution](Practices-Patterns-Dependencies-Release-Distribution)
+- [Documentation Practices](Practices-Patterns-Documentation-Practices)
+
+</details>
+
+- [Gap Analysis](Practices-Gap-Analysis)
