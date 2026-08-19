@@ -16,6 +16,7 @@ Documentation for **Quinjet**: the command line reference and the longer guides,
 - [Pull Request](CLI-Pull-Request): [View](CLI-Pull-Request-View), [Files](CLI-Pull-Request-Files), [Diff](CLI-Pull-Request-Diff), [Conversation](CLI-Pull-Request-Conversation), [Checks](CLI-Pull-Request-Checks), [Logs](CLI-Pull-Request-Logs), [Open](CLI-Pull-Request-Open), [Merge](CLI-Pull-Request-Merge), [Close](CLI-Pull-Request-Close), [Reopen](CLI-Pull-Request-Reopen)
 - [Generated](CLI-Generated): [Completions](CLI-Generated-Completions), [Man](CLI-Generated-Man), [Capabilities](CLI-Generated-Capabilities)
 - [Update](CLI-Update)
+- [Worktree](CLI-Worktree): [List](CLI-Worktree-List)
 
 ## Guides
 

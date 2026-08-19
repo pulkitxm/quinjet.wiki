@@ -40,6 +40,7 @@ quinjet update --check           check the latest stable release
 | [`quinjet status`, `diff`, `log`, `show`](CLI-Repository) | The working tree, the patch, the history, one commit |
 | [`quinjet branch`](CLI-Branch) | Listing, switching, creating, renaming, deleting, and comparing without a checkout |
 | [`quinjet stash`](CLI-Stash) | The whole stash workflow, including previewing one as a patch |
+| [`quinjet worktree list`](CLI-Worktree) | Linked checkouts of the same repository |
 
 ## Changing a repository
 

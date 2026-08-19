@@ -99,6 +99,14 @@
 
 - [Update](CLI-Update)
 
+<details>
+<summary><a href="CLI-Worktree">Worktree</a></summary>
+
+- [List](CLI-Worktree-List)
+
+</details>
+
+
 **Guides**
 
 - [Automation](Guides-Automation)
