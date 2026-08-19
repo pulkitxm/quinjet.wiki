@@ -52,7 +52,7 @@ quinjet update --check           check the latest stable release
 
 | Page | What it covers |
 | --- | --- |
-| [`quinjet pr`](CLI-Pull-Request) | Metadata, changed files, patches, the conversation, checks, run logs, and `--watch` |
+| [`quinjet pr`](CLI-Pull-Request) | Metadata, changed files, patches, the conversation, checks, run logs, merge/close/reopen, and `--watch` |
 
 ## About Quinjet itself
 

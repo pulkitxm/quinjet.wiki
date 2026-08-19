@@ -81,6 +81,9 @@
 - [Checks](CLI-Pull-Request-Checks)
 - [Logs](CLI-Pull-Request-Logs)
 - [Open](CLI-Pull-Request-Open)
+- [Merge](CLI-Pull-Request-Merge)
+- [Close](CLI-Pull-Request-Close)
+- [Reopen](CLI-Pull-Request-Reopen)
 
 </details>
 
