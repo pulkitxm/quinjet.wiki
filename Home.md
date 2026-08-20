@@ -23,6 +23,15 @@ Documentation for **Quinjet**: the command line reference and the longer guides,
 - [Automation](Guides-Automation)
 - [Watching CI](Guides-Watching-CI)
 
+## Optimization
+
+- [Git Internals](Optimization-Git-Internals): [Object Model](Optimization-Git-Internals-Object-Model), [Packfiles and Deltas](Optimization-Git-Internals-Packfiles-and-Deltas), [Shallow and Partial Clone](Optimization-Git-Internals-Shallow-and-Partial-Clone), [Merge Bases and History](Optimization-Git-Internals-Merge-Bases-and-History), [Plumbing and Porcelain](Optimization-Git-Internals-Plumbing-and-Porcelain), [Refs Index and Worktrees](Optimization-Git-Internals-Refs-Index-and-Worktrees)
+- [Diff](Optimization-Diff): [Pipeline](Optimization-Diff-Pipeline), [Algorithms](Optimization-Diff-Algorithms), [Intraline and Highlighting](Optimization-Diff-Intraline-and-Highlighting)
+- [Github](Optimization-Github): [PR Workspace](Optimization-Github-PR-Workspace), [API Strategy](Optimization-Github-API-Strategy), [Caching](Optimization-Github-Caching), [Prefetch](Optimization-Github-Prefetch), [Conversation and Checks](Optimization-Github-Conversation-and-Checks)
+- [Rendering](Optimization-Rendering): [Viewport](Optimization-Rendering-Viewport), [Progressive Loading](Optimization-Rendering-Progressive-Loading), [Concurrency](Optimization-Rendering-Concurrency)
+- [Benchmarking](Optimization-Benchmarking)
+- [Techniques](Optimization-Techniques)
+
 ## Rust practices
 
 - [Overview](Practices)

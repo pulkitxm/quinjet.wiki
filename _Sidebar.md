@@ -112,6 +112,56 @@
 - [Automation](Guides-Automation)
 - [Watching CI](Guides-Watching-CI)
 
+**Optimization**
+
+
+<details>
+<summary><a href="Optimization-Git-Internals">Git Internals</a></summary>
+
+- [Object Model](Optimization-Git-Internals-Object-Model)
+- [Packfiles and Deltas](Optimization-Git-Internals-Packfiles-and-Deltas)
+- [Shallow and Partial Clone](Optimization-Git-Internals-Shallow-and-Partial-Clone)
+- [Merge Bases and History](Optimization-Git-Internals-Merge-Bases-and-History)
+- [Plumbing and Porcelain](Optimization-Git-Internals-Plumbing-and-Porcelain)
+- [Refs Index and Worktrees](Optimization-Git-Internals-Refs-Index-and-Worktrees)
+
+</details>
+
+
+<details>
+<summary><a href="Optimization-Diff">Diff</a></summary>
+
+- [Pipeline](Optimization-Diff-Pipeline)
+- [Algorithms](Optimization-Diff-Algorithms)
+- [Intraline and Highlighting](Optimization-Diff-Intraline-and-Highlighting)
+
+</details>
+
+
+<details>
+<summary><a href="Optimization-Github">Github</a></summary>
+
+- [PR Workspace](Optimization-Github-PR-Workspace)
+- [API Strategy](Optimization-Github-API-Strategy)
+- [Caching](Optimization-Github-Caching)
+- [Prefetch](Optimization-Github-Prefetch)
+- [Conversation and Checks](Optimization-Github-Conversation-and-Checks)
+
+</details>
+
+
+<details>
+<summary><a href="Optimization-Rendering">Rendering</a></summary>
+
+- [Viewport](Optimization-Rendering-Viewport)
+- [Progressive Loading](Optimization-Rendering-Progressive-Loading)
+- [Concurrency](Optimization-Rendering-Concurrency)
+
+</details>
+
+- [Benchmarking](Optimization-Benchmarking)
+- [Techniques](Optimization-Techniques)
+
 **Rust practices**
 
 - [Overview](Practices)
