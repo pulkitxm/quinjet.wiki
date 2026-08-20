@@ -24,6 +24,7 @@
 - [Stage](CLI-Changes-Stage)
 - [Unstage](CLI-Changes-Unstage)
 - [Discard](CLI-Changes-Discard)
+- [Remove](CLI-Changes-Remove)
 - [Commit](CLI-Changes-Commit)
 - [Resolve](CLI-Changes-Resolve)
 - [Cherry Pick](CLI-Changes-Cherry-Pick)

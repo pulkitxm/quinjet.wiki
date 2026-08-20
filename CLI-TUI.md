@@ -281,7 +281,7 @@ drawn. Keys that only move the view have no verb, and say so.
 
 The verbs in the right-hand column are documented in their groups:
 [`status`, `diff`, `log`, `show`](CLI-Repository),
-[`stage`, `unstage`, `discard`, `commit`, `resolve`](CLI-Changes),
+[`stage`, `unstage`, `discard`, `remove`, `commit`, `resolve`](CLI-Changes),
 [`branch`](CLI-Branch), [`stash`](CLI-Stash),
 [`fetch`, `pull`, `push`, `sync`, `repos`](CLI-Remotes) and
 [`pr`](CLI-Pull-Request).
@@ -301,6 +301,13 @@ The verbs in the right-hand column are documented in their groups:
 | `a` | `quinjet stage --all` |
 | `U` | `quinjet unstage --all` |
 | `x` on a normal change, then `y` or Enter | `quinjet discard <path> --yes` |
+| `x` with files checked, then `y` or Enter | `quinjet discard <paths> --yes` |
+| `Revert (n)` in the toolbar, then `y` or Enter | `quinjet discard <paths> --yes` |
+| `Stash (n)` in the toolbar | `quinjet stash push -- <paths>` |
+| the checkbox on a group header | checks or clears every file in that group; selection state, not an operation |
+| `X` on a file row, then `y` or Enter | `quinjet remove <path> --yes` |
+| Remove Checked Files in the dropdown, then `y` or Enter | `quinjet remove <paths> --yes` |
+| Revert Unstaged Changes / Revert All Changes in the dropdown, then `y` or Enter | `quinjet discard <paths> --yes` |
 | `x` on a conflict | opens the conflict resolution modal, matching `quinjet resolve <path> --ours`, `--theirs`, or `--stage`; conflict discard is not an operation |
 | `c`, then `Ctrl+Enter` | `quinjet commit -m "<message>"` |
 | Amend in the command palette | `quinjet commit -m "<message>" --amend` |

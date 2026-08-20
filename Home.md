@@ -9,7 +9,7 @@ Documentation for **Quinjet**: the command line reference and the longer guides,
 - [Conventions](CLI-Conventions)
 - [TUI](CLI-TUI)
 - [Repository](CLI-Repository): [Status](CLI-Repository-Status), [Diff](CLI-Repository-Diff), [Log](CLI-Repository-Log), [Show](CLI-Repository-Show)
-- [Changes](CLI-Changes): [Stage](CLI-Changes-Stage), [Unstage](CLI-Changes-Unstage), [Discard](CLI-Changes-Discard), [Commit](CLI-Changes-Commit), [Resolve](CLI-Changes-Resolve), [Cherry Pick](CLI-Changes-Cherry-Pick), [Revert](CLI-Changes-Revert)
+- [Changes](CLI-Changes): [Stage](CLI-Changes-Stage), [Unstage](CLI-Changes-Unstage), [Discard](CLI-Changes-Discard), [Remove](CLI-Changes-Remove), [Commit](CLI-Changes-Commit), [Resolve](CLI-Changes-Resolve), [Cherry Pick](CLI-Changes-Cherry-Pick), [Revert](CLI-Changes-Revert)
 - [Remotes](CLI-Remotes): [Fetch](CLI-Remotes-Fetch), [Pull](CLI-Remotes-Pull), [Push](CLI-Remotes-Push), [Sync](CLI-Remotes-Sync), [Repos](CLI-Remotes-Repos)
 - [Branch](CLI-Branch): [List](CLI-Branch-List), [Switch](CLI-Branch-Switch), [Create](CLI-Branch-Create), [Rename](CLI-Branch-Rename), [Delete](CLI-Branch-Delete), [Compare](CLI-Branch-Compare)
 - [Stash](CLI-Stash): [List](CLI-Stash-List), [Push](CLI-Stash-Push), [Apply](CLI-Stash-Apply), [Pop](CLI-Stash-Pop), [Drop](CLI-Stash-Drop), [Clear](CLI-Stash-Clear), [Show](CLI-Stash-Show)
