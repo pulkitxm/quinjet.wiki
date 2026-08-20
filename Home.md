@@ -21,6 +21,7 @@ Documentation for **Quinjet**: the command line reference and the longer guides,
 ## Guides
 
 - [Automation](Guides-Automation)
+- [Homebrew](Guides-Homebrew)
 - [Watching CI](Guides-Watching-CI)
 
 ## Optimization

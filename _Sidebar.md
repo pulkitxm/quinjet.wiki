@@ -110,6 +110,7 @@
 **Guides**
 
 - [Automation](Guides-Automation)
+- [Homebrew](Guides-Homebrew)
 - [Watching CI](Guides-Watching-CI)
 
 **Optimization**
