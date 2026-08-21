@@ -110,9 +110,11 @@
 
 **Guides**
 
+- [Apt](Guides-Apt)
 - [Automation](Guides-Automation)
 - [Homebrew](Guides-Homebrew)
 - [Watching CI](Guides-Watching-CI)
+- [Winget](Guides-Winget)
 
 **Optimization**
 
