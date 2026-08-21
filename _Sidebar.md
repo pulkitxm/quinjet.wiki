@@ -90,6 +90,7 @@
 - [Ready](CLI-Pull-Request-Ready)
 - [Draft](CLI-Pull-Request-Draft)
 - [Review](CLI-Pull-Request-Review)
+- [Reviews](CLI-Pull-Request-Reviews)
 - [Comment](CLI-Pull-Request-Comment)
 - [Edit Last Comment](CLI-Pull-Request-Edit-Last-Comment)
 - [Delete Last Comment](CLI-Pull-Request-Delete-Last-Comment)
