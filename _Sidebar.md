@@ -120,6 +120,14 @@
 
 
 <details>
+<summary><a href="CLI-Project">Project</a></summary>
+
+- [List](CLI-Project-List)
+
+</details>
+
+
+<details>
 <summary><a href="CLI-Remote">Remote</a></summary>
 
 - [List](CLI-Remote-List)

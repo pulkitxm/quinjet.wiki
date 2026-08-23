@@ -22,6 +22,7 @@ quinjet completions bash         generate metadata without a repository
 quinjet completions --install    install completions and the q shortcut
 quinjet man --dir ./man1         generate all manual pages on demand
 quinjet capabilities --json      inspect the installed command surface
+quinjet project list --json      recent projects and all linked worktrees
 quinjet update --check           check the latest stable release
 ```
 
@@ -42,6 +43,7 @@ quinjet update --check           check the latest stable release
 | [`quinjet branch`](CLI-Branch) | Listing, switching, creating, renaming, deleting, and comparing without a checkout |
 | [`quinjet stash`](CLI-Stash) | The whole stash workflow, including previewing one as a patch |
 | [`quinjet worktree list`](CLI-Worktree) | Linked checkouts of the same repository |
+| [`quinjet project list`](CLI-Project) | Recently opened repositories grouped with their linked worktrees |
 
 ## Changing a repository
 
