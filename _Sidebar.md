@@ -149,6 +149,7 @@
 
 - [Apt](Guides-Apt)
 - [Automation](Guides-Automation)
+- [Edith](Guides-Edith)
 - [Homebrew](Guides-Homebrew)
 - [Watching CI](Guides-Watching-CI)
 - [Winget](Guides-Winget)
