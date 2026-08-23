@@ -118,6 +118,15 @@
 
 </details>
 
+
+<details>
+<summary><a href="CLI-Remote">Remote</a></summary>
+
+- [List](CLI-Remote-List)
+- [Forget](CLI-Remote-Forget)
+
+</details>
+
 - [Update](CLI-Update)
 
 <details>
