@@ -76,6 +76,7 @@
 <summary><a href="CLI-Pull-Request">Pull Request</a></summary>
 
 - [View](CLI-Pull-Request-View)
+- [Commits](CLI-Pull-Request-Commits)
 - [Files](CLI-Pull-Request-Files)
 - [Diff](CLI-Pull-Request-Diff)
 - [Conversation](CLI-Pull-Request-Conversation)
@@ -132,6 +133,32 @@
 
 - [List](CLI-Remote-List)
 - [Forget](CLI-Remote-Forget)
+
+</details>
+
+
+<details>
+<summary><a href="CLI-Stack">Stack</a></summary>
+
+- [View](CLI-Stack-View)
+- [Files](CLI-Stack-Files)
+- [Diff](CLI-Stack-Diff)
+- [Init](CLI-Stack-Init)
+- [Add](CLI-Stack-Add)
+- [Checkout](CLI-Stack-Checkout)
+- [Modify](CLI-Stack-Modify)
+- [Unstack](CLI-Stack-Unstack)
+- [Link](CLI-Stack-Link)
+- [Merge](CLI-Stack-Merge)
+- [Push](CLI-Stack-Push)
+- [Rebase](CLI-Stack-Rebase)
+- [Submit](CLI-Stack-Submit)
+- [Sync](CLI-Stack-Sync)
+- [Bottom](CLI-Stack-Bottom)
+- [Down](CLI-Stack-Down)
+- [Top](CLI-Stack-Top)
+- [Trunk](CLI-Stack-Trunk)
+- [Up](CLI-Stack-Up)
 
 </details>
 
