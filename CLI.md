@@ -38,7 +38,7 @@ quinjet update --check           check the latest stable release
 
 | Page | What it covers |
 | --- | --- |
-| [`quinjet status`, `diff`, `log`, `show`](CLI-Repository) | The working tree, the patch, the history, one commit |
+| [`quinjet status`, `diff`, `log`, `show`, `search`](CLI-Repository) | The working tree, the patch, the history, one commit, and list search |
 | [`quinjet --remote`, `remote list`, `remote forget`](CLI-Remote) | Run on an SSH machine and inspect recent remote repositories |
 | [`quinjet branch`](CLI-Branch) | Listing, switching, creating, renaming, deleting, and comparing without a checkout |
 | [`quinjet stash`](CLI-Stash) | The whole stash workflow, including previewing one as a patch |

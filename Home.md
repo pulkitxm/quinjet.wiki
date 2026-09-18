@@ -8,7 +8,7 @@ Documentation for **Quinjet**: the command line reference and the longer guides,
 - [Getting Started](CLI-Getting-Started)
 - [Conventions](CLI-Conventions)
 - [TUI](CLI-TUI)
-- [Repository](CLI-Repository): [Status](CLI-Repository-Status), [Diff](CLI-Repository-Diff), [Log](CLI-Repository-Log), [Show](CLI-Repository-Show)
+- [Repository](CLI-Repository): [Status](CLI-Repository-Status), [Diff](CLI-Repository-Diff), [Log](CLI-Repository-Log), [Show](CLI-Repository-Show), [Search](CLI-Repository-Search)
 - [Changes](CLI-Changes): [Stage](CLI-Changes-Stage), [Unstage](CLI-Changes-Unstage), [Discard](CLI-Changes-Discard), [Remove](CLI-Changes-Remove), [Commit](CLI-Changes-Commit), [Resolve](CLI-Changes-Resolve), [Cherry Pick](CLI-Changes-Cherry-Pick), [Revert](CLI-Changes-Revert)
 - [Remotes](CLI-Remotes): [Fetch](CLI-Remotes-Fetch), [Pull](CLI-Remotes-Pull), [Push](CLI-Remotes-Push), [Sync](CLI-Remotes-Sync), [Repos](CLI-Remotes-Repos)
 - [Branch](CLI-Branch): [List](CLI-Branch-List), [Switch](CLI-Branch-Switch), [Create](CLI-Branch-Create), [Rename](CLI-Branch-Rename), [Delete](CLI-Branch-Delete), [Compare](CLI-Branch-Compare)

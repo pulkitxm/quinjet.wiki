@@ -14,6 +14,7 @@
 - [Diff](CLI-Repository-Diff)
 - [Log](CLI-Repository-Log)
 - [Show](CLI-Repository-Show)
+- [Search](CLI-Repository-Search)
 
 </details>
 
