@@ -179,6 +179,7 @@
 - [Automation](Guides-Automation)
 - [Edith](Guides-Edith)
 - [Homebrew](Guides-Homebrew)
+- [Release Performance](Guides-Release-Performance)
 - [Watching CI](Guides-Watching-CI)
 - [Winget](Guides-Winget)
 
