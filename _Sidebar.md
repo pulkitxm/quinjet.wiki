@@ -120,6 +120,7 @@
 
 </details>
 
+- [Account](CLI-Account)
 
 <details>
 <summary><a href="CLI-Project">Project</a></summary>
