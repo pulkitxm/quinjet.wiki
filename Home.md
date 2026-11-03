@@ -28,6 +28,7 @@ Documentation for **Quinjet**: the command line reference and the longer guides,
 - [Automation](Guides-Automation)
 - [Edith](Guides-Edith)
 - [Homebrew](Guides-Homebrew)
+- [Ppa](Guides-Ppa)
 - [Release Performance](Guides-Release-Performance)
 - [Watching CI](Guides-Watching-CI)
 - [Winget](Guides-Winget)

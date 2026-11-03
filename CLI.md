@@ -73,6 +73,7 @@ Account switching: [`quinjet account list`, `account switch`](CLI-Account).
 
 | Page | What it covers |
 | --- | --- |
+| [Installing from the Ubuntu PPA](Guides-Ppa) | Launchpad PPA setup on Ubuntu, upgrades, package contents, and removal |
 | [Installing with apt](Guides-Apt) | Signed Debian and Ubuntu repository setup, upgrades, package contents, and removal |
 | [Installing with Winget](Guides-Winget) | Windows installation, upgrades, package inspection, and removal |
 | [Installing with Homebrew](Guides-Homebrew) | Tap installation on macOS and Linux, upgrades, package contents, and removal |
