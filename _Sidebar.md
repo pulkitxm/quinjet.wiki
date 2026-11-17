@@ -121,6 +121,30 @@
 </details>
 
 - [Account](CLI-Account)
+- [Ai](CLI-Ai)
+
+<details>
+<summary><a href="CLI-Graft">Graft</a></summary>
+
+- [Start](CLI-Graft-Start)
+- [Serve](CLI-Graft-Serve)
+- [Module](CLI-Graft-Module)
+- [Add](CLI-Graft-Add)
+- [List](CLI-Graft-List)
+- [Remove](CLI-Graft-Remove)
+- [Tools](CLI-Graft-Tools)
+- [Call](CLI-Graft-Call)
+
+</details>
+
+
+<details>
+<summary><a href="CLI-Mcp">Mcp</a></summary>
+
+- [Install](CLI-Mcp-Install)
+
+</details>
+
 
 <details>
 <summary><a href="CLI-Project">Project</a></summary>
@@ -179,6 +203,7 @@
 - [Apt](Guides-Apt)
 - [Automation](Guides-Automation)
 - [Edith](Guides-Edith)
+- [Graftcode](Guides-Graftcode)
 - [Homebrew](Guides-Homebrew)
 - [Ppa](Guides-Ppa)
 - [Release Performance](Guides-Release-Performance)

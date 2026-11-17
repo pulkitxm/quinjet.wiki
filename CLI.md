@@ -61,6 +61,14 @@ Account switching: [`quinjet account list`, `account switch`](CLI-Account).
 | [`quinjet pr`](CLI-Pull-Request) | Metadata, commits, files, conversation, checks, reviews, lifecycle, merge, metadata editing, and notifications |
 | [`quinjet stack`](CLI-Stack) | Ordered stacked pull requests and exact composed range comparisons |
 
+## Graftcode
+
+| Page | What it covers |
+| --- | --- |
+| [`quinjet mcp`](CLI-Mcp) | The MCP server agents start themselves, and connecting the agents on this machine |
+| [`quinjet ai`](CLI-Ai) | Claude commit messages, reviews, failing-check explanations, and pull-request triage |
+| [`quinjet graft`](CLI-Graft) | The shared gateway, serving one repository for typed Grafts, and calling other gateways with repository context |
+
 ## About Quinjet itself
 
 | Page | What it covers |
@@ -79,6 +87,7 @@ Account switching: [`quinjet account list`, `account switch`](CLI-Account).
 | [Installing with Homebrew](Guides-Homebrew) | Tap installation on macOS and Linux, upgrades, package contents, and removal |
 | [Watching CI from a script](Guides-Watching-CI) | Blocking on checks, reading the verdict from an exit code, and pulling a failing job's log out with `jq` |
 | [Automating Quinjet](Guides-Automation) | Capability discovery, JSON contracts, non-interactive behavior, and completion setup |
+| [Quinjet and Graftcode](Guides-Graftcode) | Connecting agents once, the shared gateway, Claude in Quinjet, and typed Grafts |
 
 ## The short version
 
