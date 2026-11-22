@@ -31,6 +31,7 @@ Documentation for **Quinjet**: the command line reference and the longer guides,
 - [Automation](Guides-Automation)
 - [Edith](Guides-Edith)
 - [Graftcode](Guides-Graftcode)
+- [Graftcode Demo](Guides-Graftcode-Demo)
 - [Homebrew](Guides-Homebrew)
 - [Ppa](Guides-Ppa)
 - [Release Performance](Guides-Release-Performance)
