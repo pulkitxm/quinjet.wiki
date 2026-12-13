@@ -31,7 +31,7 @@ with Quinjet when it is missing.
 
 Prebuilt binaries exist for Apple Silicon, Intel Macs, and Linux on x86-64 and
 aarch64. Windows is served by the [PowerShell
-installer](https://github.com/pulkitxm/quinjet/blob/main/README.md#install-script), not by Homebrew.
+installer](Guides-Installation#install-script), not by Homebrew.
 
 ## Update
 

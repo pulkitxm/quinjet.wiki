@@ -33,8 +33,12 @@ Documentation for **Quinjet**: the command line reference and the longer guides,
 - [Graftcode](Guides-Graftcode)
 - [Graftcode Demo](Guides-Graftcode-Demo)
 - [Homebrew](Guides-Homebrew)
+- [Installation](Guides-Installation)
+- [Performance and Safety](Guides-Performance-and-Safety)
 - [Ppa](Guides-Ppa)
 - [Release Performance](Guides-Release-Performance)
+- [Snap](Guides-Snap)
+- [Usage](Guides-Usage)
 - [Watching CI](Guides-Watching-CI)
 - [Winget](Guides-Winget)
 
